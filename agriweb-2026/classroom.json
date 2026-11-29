@@ -1,0 +1,25 @@
+{
+  "schema": "classroom50/classroom/v1",
+  "name": "Agriweb Hub 2026",
+  "short_name": "agriweb-2026",
+  "term": "2026",
+  "org": "Agriweb-hub",
+  "team": {
+    "id": 20924955,
+    "slug": "classroom50-agriweb-2026"
+  },
+  "teams": {
+    "teacher": {
+      "id": 20924956,
+      "slug": "classroom50-agriweb-2026-teacher"
+    },
+    "hta": {
+      "id": 20924957,
+      "slug": "classroom50-agriweb-2026-hta"
+    },
+    "ta": {
+      "id": 20924958,
+      "slug": "classroom50-agriweb-2026-ta"
+    }
+  }
+}
