@@ -4,7 +4,7 @@
     {
       "slug": "web-profile",
       "name": "Web Profile",
-      "description": "Build a personal profile website using HTML, CSS and JavaScript. Read the README in your repository for the full brief.",
+      "description": "Build a personal profile website using HTML, CSS and JavaScript. After accepting, go to https://agriweb-hub.github.io/ and click your Open in VS Code button. Full instructions are in the repository README.",
       "template": {
         "owner": "Agriweb-hub",
         "repo": "web-profile-template",
