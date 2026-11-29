@@ -1,4 +1,24 @@
 {
   "schema": "classroom50/assignments/v1",
-  "assignments": []
+  "assignments": [
+    {
+      "slug": "web-profile",
+      "name": "Web Profile",
+      "description": "Build a personal profile website using HTML, CSS and JavaScript. Read the README in your repository for the full brief.",
+      "template": {
+        "owner": "Agriweb-hub",
+        "repo": "web-profile-template",
+        "branch": "main"
+      },
+      "due": "2026-12-06T23:59:00Z",
+      "due_meta": {
+        "input": "2026-12-06T23:59:00+00:00",
+        "offset": "+00:00",
+        "source": "explicit-offset"
+      },
+      "mode": "individual",
+      "autograder": "default",
+      "feedback_pr": true
+    }
+  ]
 }
